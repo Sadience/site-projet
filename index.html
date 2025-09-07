@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Personnel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+      <div class="logo">
+        <h1>Ouedraogo <span class="vert">Halimatousadia</span></h1>
+      </div>
+
+      <div class="navbar">
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="àpropos.html">A propos de moi</a></li>
+            <li><a href="projet.html">Projets</a></li>
+            <li><a href="compétences.html">Compétences</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+
+    <section>
+        <div class="presentation">
+            <div class="barre">
+                <p>Je suis <span class="vert">Ouedraogo Sadia</span>, Développeuse en devenir</p>
+                <p id="pas">passionnée par le web et le design!</p>
+                <button class="btl"><a href="projet.html">Voir mes projets</a></button>
+            </div>
+            <div class="illustration">
+                <img src="images.jpeg" alt="photo dev">
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="texte">
+            <h2><span class="vert">A propos</span></h2>
+            <div class="proposmoi">
+                <div class="moncv">
+                    <p>Je m'appelle <span class="vert">Ouedraogo</span>, passionnée par la <br>création de sites web modernes et interactfs.</p>
+                    <p>Je suis actuellement étudiante en <span class="vert">développement web</span>, <br>et je cherche à améliorer mes compétences en JavaScript, HTML et CSS.</p>
+                    <P>J'adore transformer mes idées en projets concrets <br>et expérimenter avec les nouvelles technologies. </P>
+                    <a href="mon_fcher.zip" download class="btl2">Télécharger mon CV</a>
+                </div>
+                <div class="photo">
+                    <img src="photo.jpeg" alt="une photo de moi" width="40%">
+                </div>
+            </div> <hr>
+        </div>
+    </section>
+    <section class="projet">
+  <div class="grande">
+    <h2><span class="vert">Mes projets</span></h2>
+
+    <div class="projet-section">
+      <div class="jeu">
+        <p>Un mini-jeu interactif en JavaScript</p>
+        <p class="web">qui utilise des évènements DOM.</p>
+        <p class="htm">#html, #css, #js</p>
+        <a href="projet.html" class="btl3">Voir</a>
+      </div>
+
+      <div class="jeu">
+        <p>Un mini-jeu interactif en JavaScript</p>
+        <p class="web">qui utilise des évènements DOM.</p>
+        <p class="htm">#html, #css, #js</p>
+        <a href="projet.html" class="btl3">Voir</a>
+      </div>
+
+      <div class="jeu">
+        <p>Un mini-jeu interactif en JavaScript</p>
+        <p class="web">qui utilise des évènements DOM.</p>
+        <p class="htm">#html, #css, #js</p>
+        <a href="projet.html" class="btl3">Voir</a>
+      </div>
+    </div>
+  </div>
+</section>
+    <section class="competences">
+  <div class="cont">
+    <h1>Mes Compétences</h1>
+
+    <div class="skills-section">
+      
+      <!-- Soft Skills -->
+      <div class="card">
+        <h2>Soft Skills</h2>
+
+        <div class="skill">
+          <p>Gestion de projet</p>
+          <div class="progress-bar">
+            <div class="progress gestion"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>Résolution de problème</p>
+          <div class="progress-bar">
+            <div class="progress resolution"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>Adaptabilité</p>
+          <div class="progress-bar">
+            <div class="progress adaptabilite"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hard Skills -->
+      <div class="card">
+        <h2>Hard Skills</h2>
+
+        <div class="skill">
+          <p>HTML</p>
+          <div class="progress-bar">
+            <div class="progress html"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>CSS</p>
+          <div class="progress-bar">
+            <div class="progress css"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>JavaScript</p>
+          <div class="progress-bar">
+            <div class="progress js"></div>
+          </div>
+        </div>
+
+        <div class="skill">
+          <p>VS Code</p>
+          <div class="progress-bar">
+            <div class="progress vscode"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+    <section>
+        <div class="formulaire">
+            <p> Vous avez un <span class="vert">projet en tete ?</span></p>
+            <p id="tact">N'hésitez pas à me <span class="vert">contacter</span></p>
+            <form id="formul">
+                <div class="form">
+                    <div>
+                        <label for="prenom" id="pre">votre prénom</label><br>
+                        <input type="text" id="prenom" placeholder="entrez votre prénom" required><br><br>
+                    </div>
+                    <div>
+                        <label for="nom" id="no">votre nom</label><br>
+                        <input type="text" id="nom" placeholder="entrez votre nom" required><br><br>
+                    </div>
+                </div>
+                <textarea name="sujet" id="sujet" placeholder="entrez votre message" cols="49" rows="1" required></textarea><br><br>  
+                <textarea name="message" id="message" placeholder="ecrivez votre message" required cols="49" rows="8"></textarea><br><br>
+                <button class="btl4" type="submit">Envoyer</button>
+
+            </form>
+        </div>
+    </section>
+    </main>
+        <footer>
+            <div class="dernier">
+                <div class="foot">
+                    <P>Designed by <span class="vert">Halimatousadia</span>  with HTML CSS JS</P>
+                </div>
+                <div class="left">
+                    <p>Tous droits réservés-2025</p>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
